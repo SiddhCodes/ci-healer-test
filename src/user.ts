@@ -1,7 +1,7 @@
 export interface UserProfile {
   id: number;
   name: string;
-  email: string;
+  email: string | undefined;
 }
 
 export function formatUserBadge(user: UserProfile): string {
