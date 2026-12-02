@@ -1,0 +1,12 @@
+{
+  "name": "ci-healer-test",
+  "version": "1.0.0",
+  "description": "Test repository for GitHub App CI failure debugger",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
